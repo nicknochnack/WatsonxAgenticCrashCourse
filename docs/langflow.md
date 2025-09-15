@@ -33,17 +33,11 @@ Langflow is a visual framework for building multi-agent and RAG applications. It
 
 Getting started with Langflow is straightforward:
 
-### Option 1: DataStax Trial (Recommended)
+### Option 1: Langflow Desktop (Recommended)
 
-1. **Sign up for a Langflow Trial via the DataStax Website**:
-   ```
-   https://astra.datastax.com/signup?type=langflow
-   ```
+1. **Download and install** the **[Langflow Desktop app](https://www.langflow.org/desktop)**
 
-2. **Access Langflow**:
-   ```
-   https://astra.datastax.com/langflow
-   ```
+2. **Open the application**:
 
 3. **Start building** your first flow!
 
@@ -267,6 +261,6 @@ Explore the Langflow resources:
 ## Additional Resources
 
 - [Langflow Documentation](https://docs.langflow.org/) - Official documentation
-- [Community Flows](https://github.com/langflow-ai/langflow) - Example workflows from the community
-- [DataStax Langflow](https://astra.datastax.com/langflow) - Hosted Langflow service
+- [Langflow blog](https://www.langflow.org/blog) - Example apps and the latest langflow news
+- [Langflow on YouTube](https://www.youtube.com/@langflow) - Walkthroughs on building flows
 - [IBM watsonx.ai Integration](https://www.ibm.com/products/watsonx-ai) - Enterprise AI platform

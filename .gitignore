@@ -9,6 +9,10 @@ wheels/
 # Virtual environments
 .venv
 
+# Ruby-generated file
+Gemfile.lock
+_site/
+
 archive
 data
 videos
